@@ -26,7 +26,7 @@ Ideal para aplicações CLI, desktop ou serviços que precisam salvar preferênc
 ## 📦 Instalação
 
 ```bash
-go get github.com/profmugomes/mgsettings
+go get github.com/mugomes/mgsettings
 ```
 
 ---
@@ -36,7 +36,7 @@ go get github.com/profmugomes/mgsettings
 ### Carregando configurações
 
 ```go
-import "github.com/profmugomes/mgsettings"
+import "github.com/mugomes/mgsettings"
 
 cfg, err := mgsettings.Load("meuapp", true)
 if err != nil {
@@ -105,13 +105,13 @@ Se a chave não existir, o valor padrão será retornado.
 
 ## 🧩 Compatibilidade
 
-* Go 1.26.5+
+* Go 1.27.2+
 
 ---
 
 ## 👤 Autor
 
-**Murilo Gomes Julio**
+**Murilo Gomes**
 
 🔗 [https://www.profmugomes.com.br](https://www.profmugomes.com.br)
 
@@ -121,9 +121,7 @@ Se a chave não existir, o valor padrão será retornado.
 
 ## License
 
-Copyright (c) 2025-2026 Murilo Gomes Julio. All Rights Reserved.
-
-This project is licensed under the PolyForm Perimeter License 1.0.1.
+Copyright (c) 2025-2026 Murilo Gomes <profmugomes.com.br>. All Rights Reserved.
 
 ### Summary
 
