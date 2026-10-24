@@ -1,3 +1,3 @@
-module github.com/mugomes/mgsettings/v4
+module github.com/profmugomes/mgsettings/v5
 
 go 1.27.2
