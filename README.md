@@ -26,7 +26,7 @@ Ideal para aplicações CLI, desktop ou serviços que precisam salvar preferênc
 ## 📦 Instalação
 
 ```bash
-go get github.com/profmugomes/mgsettings
+go get github.com/profmugomes/mgsettings/v5
 ```
 
 ---
@@ -36,7 +36,7 @@ go get github.com/profmugomes/mgsettings
 ### Carregando configurações
 
 ```go
-import "github.com/profmugomes/mgsettings"
+import "github.com/profmugomes/mgsettings/v5"
 
 cfg, err := mgsettings.Load("meuapp", true)
 if err != nil {
@@ -105,7 +105,7 @@ Se a chave não existir, o valor padrão será retornado.
 
 ## 🧩 Compatibilidade
 
-* Go 1.27.2+
+* Go 1.27.3+
 
 ---
 
